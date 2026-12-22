@@ -1,5 +1,4 @@
 # webpack-uploadfiles-plugin
-`in your webpack.conf.js`
 
 ## 安装
 `npm install webpack-uploadfiles-plugin --save-dev`
