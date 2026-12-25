@@ -1,12 +1,21 @@
 # webpack-uploadfiles-plugin
 
 ## 安装
+
 `npm install webpack-uploadfiles-plugin --save-dev`
-or
+
+或
+
 `yarn add webpack-uploadfiles-plugin --dev`
+
+## 预览
+
+<https://listen80.github.io/webpack-uploadfiles-plugin/>
+
 ## 说明
-此插件用于在 webpack项目`开发过程`中，保存文件后，编译完成时，会自动上传文件到服务器。
-同时，支持缓存功能，可避免重复上传相同文件，提高上传效率。
+
+Webpack 插件：开发过程中保存文件、编译完成后自动将产物上传到服务器；内置缓存，可避免重复上传相同文件，提高上传效率。
+
 ## 配置
 ```js
 var webpackUploadfilesPlugin = require('webpack-uploadfiles-plugin');
@@ -26,7 +35,7 @@ module.exports = {
       password: 'password',
       // 本地待上传文件的目录，默认为 dist
       from: 'dist',
-      // 当前工作目录，默认为 dist，默认dist下文件集会去除cwd路径到to路径
+      // 当前工作目录，默认为 dist；cwd 下的文件路径会去除前缀后再拼到远程目录
       cwd: 'dist',
       // 服务器上的远程目录，需替换为实际值
       to: 'remote_dir',
